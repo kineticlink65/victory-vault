@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Victory Vault</string>
+    <string name="app_title">VICTORY VAULT</string>
+
+    <string name="splash_title">VICTORY VAULT</string>
+    <string name="splash_subtitle">VAULT INSPECTION PROTOCOL</string>
+    <string name="splash_loading">LOADING</string>
+
+    <string name="menu_clearance">CLEARANCE 03</string>
+    <string name="menu_tile_title">PATROL RUN</string>
+    <string name="menu_tile_hint">3 SCANS · 65 SECOND CIRCUIT</string>
+    <string name="menu_practice_hint">NO PATROL · NO TIMER</string>
+    <string name="menu_rules_hint">CONTROLS · CONTACT LOG</string>
+    <string name="menu_footer">FICTIONAL SCORES · OFFLINE · NO REAL PRIZES</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_practice">PRACTICE</string>
+    <string name="cta_rules">RULES</string>
+    <string name="cta_go">GO</string>
+    <string name="cta_brake">BRAKE</string>
+    <string name="cta_extract">EXTRACT</string>
+    <string name="cta_scan_again">SCAN AGAIN</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_resume">RESUME</string>
+
+    <string name="stat_best_time">BEST TIME</string>
+    <string name="stat_clean_locks">CLEAN LOCKS</string>
+    <string name="stat_time">TIME</string>
+    <string name="stat_scans">SCANS</string>
+
+    <string name="value_clock">%1$02d:%2$02d</string>
+    <string name="value_fraction">%1$d/%2$d</string>
+    <string name="value_number">%1$d</string>
+    <string name="value_percent">%1$d%%</string>
+
+    <string name="game_scans">SCANS %1$d/%2$d</string>
+    <string name="game_patrol_clock">PATROL %1$02d:%2$02d</string>
+    <string name="game_practice_mode">PRACTICE · NO PATROL</string>
+    <string name="game_ticker_idle">SCANNER DOCKED · READY</string>
+    <string name="game_ticker_contact">CONTACT HELD · %1$d%%</string>
+    <string name="game_ticker_break">BREAK · %1$s · -%2$d%%</string>
+    <string name="game_ticker_scanning">SEEKING CONTACT</string>
+    <string name="game_hint">DRAG TO PILOT · STAY INSIDE THE SCAN RING · HOLD BRAKE TO STEADY</string>
+    <string name="label_thrust">THRUST</string>
+
+    <string name="cause_overshot">OVERSHOT</string>
+    <string name="cause_drift">DRIFT</string>
+    <string name="cause_spin_loss">SPUN OUT</string>
+    <string name="cause_beam_dodge">BEAM DODGE</string>
+
+    <string name="trophy_cup">CUP</string>
+    <string name="trophy_plate">PLATE</string>
+    <string name="trophy_medallion">MEDALLION</string>
+
+    <string name="log_title">CONTACT LOG</string>
+    <string name="log_empty">NO BREAKS LOGGED · PERFECT CONTACT</string>
+    <string name="log_row">%1$s · %2$s · -%3$d%%</string>
+
+    <string name="outcome_clean">EXTRACTION CLEAN</string>
+    <string name="outcome_spotted">SPOTTED</string>
+    <string name="outcome_sealed">VAULT SEALED</string>
+    <string name="outcome_practice">PRACTICE LOGGED</string>
+    <string name="outcome_clean_note">3 TROPHIES CERTIFIED · HATCH CLEARED</string>
+    <string name="outcome_spotted_note">PATROL BEAM CAUGHT THE SCANNER</string>
+    <string name="outcome_sealed_note">CIRCUIT CLOSED BEFORE EXTRACTION</string>
+    <string name="outcome_practice_note">NO PATROL · RUN NOT RANKED</string>
+
+    <string name="pause_title">HOLD POSITION</string>
+    <string name="pause_body">The scanner holds position while the vault keeps turning.</string>
+
+    <string name="rules_title">VAULT RULES</string>
+    <string name="rules_step_one">01 · PILOT</string>
+    <string name="rules_body_one">DRAG INSIDE THE VAULT. THE SCANNER CHASES YOUR FINGER AND KEEPS ITS MOMENTUM.</string>
+    <string name="rules_step_two">02 · SCAN</string>
+    <string name="rules_body_two">THE SCANNER CHARGES ONLY INSIDE THE MOVING OUTLINE. LEAVE IT AND THE CHARGE DRAINS FASTER.</string>
+    <string name="rules_step_three">03 · EXTRACT</string>
+    <string name="rules_body_three">THREE SCANS OPEN THE HATCH. CROSS THE RED RING ONLY WHILE THE BEAM IS FAR AWAY.</string>
+    <string name="rules_markers_label">CONTACT MARKERS</string>
+    <string name="rules_markers_caption">MARK WHERE THE SCAN BROKE</string>
+
+    <string name="state_brake_engaged">brake engaged</string>
+    <string name="state_brake_ready">brake ready</string>
+    <string name="state_markers_on">contact markers on</string>
+    <string name="state_markers_off">contact markers off</string>
+
+    <string name="cd_logo">vault emblem</string>
+    <string name="cd_drone">scanner probe</string>
+    <string name="cd_trophy">vault trophy</string>
+    <string name="cd_hatch">exit hatch emitter</string>
+    <string name="cd_pause">pause the run</string>
+</resources>
